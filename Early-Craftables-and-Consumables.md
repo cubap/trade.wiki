@@ -1,4 +1,3 @@
-# First Craftables and Consumables
 There is very little in Trade that does not require some level of skill and nothing that cannot be done better (faster or to higher quality and effectiveness) with more skill. The naked, awkward characters are inventive and will seek to satisfy hunger and security with these simple items:
 
 | Items   |  Icon  | Description 
