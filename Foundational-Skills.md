@@ -1,4 +1,3 @@
-# Foundational Skills
 At the beginning of a game, each character only has the simplest of skills from which to draw.
 Dumped in the open at a spawning location, she can `observe` the space around her, `idle` in place,
 `get` any loose items, `harvest` simple items like grasses and berries, and `walk`
@@ -9,7 +8,7 @@ Anyone with functioning eyes can look at reflected light and make some simple as
 the time to intentionally `observe` space quickly leads to knowledge about the individual entities
 found nearby (possible uses, basic composition, available actions). Some experience with `observation`
 develops into `examination` to deeply and investigate a single nearby entity. After experience allows
-characters to discern discrete types of entities, [naming](language_in_trade) is possible.
+characters to discern discrete types of entities, [naming](Language in Trade) is possible.
 
 ## Idle Time and Philosophy
 Just like in real life any character needs a little down time to completely process what has just 
