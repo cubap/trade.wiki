@@ -36,22 +36,25 @@ other low level ones would not. For example, teaching needs `communication`, but
 #### Major Deformations
 
 | # | Filter | Pattern | "Alarming chicken sausage"
-| 1 | --- | --- | ---
-| 2 | uniform vowels | / aeiou / "o" | "Olormong chockon soosogo"
-| 3 | translate consonants | c = c +> n | "Amasniph djidlep tautahe"
-| 4 | shrink alphabet | r/l u/w p/b f/v c/k/x (h) j/g t/d | "Anazing kikken zauzage"
+| --- | --- | --- | ---
+| 1 | uniform vowels | / aeiou / "o" | "Olormong chockon soosogo"
+| 2 | translate consonants | c = c +> n | "Amasniph djidlep tautahe"
+| 3 | shrink alphabet | r/l u/w p/b f/v c/k/x (h) j/g t/d | "Anazing kikken zauzage"
 
 #### Minor Deformations
 
-| 5 | collapse dipthongs | / vv / "v" | "Amazing chicken sasage"
-| 6 | drop trailing "g" or "e" | (-g) (-e) | "Amazin chicken sausag"
-| 7 | drop aitches | (h) | "Amazing cicken sausage"
-| 8 | split vowels | / aeiou / a o | "Amazang chackan saosaga"
-| 9 | accents | th/z ch/sh s/z ing/in' en,an/on | "Amazin' chickon sausage"
+| # | Filter | Pattern | "Alarming chicken sausage"
+| --- | --- | --- | ---
+| 4 | collapse dipthongs | / vv / "v" | "Amazing chicken sasage"
+| 5 | drop trailing "g" or "e" | (-g) (-e) | "Amazin chicken sausag"
+| 6 | drop aitches | (h) | "Amazing cicken sausage"
+| 7 | split vowels | / aeiou / a o | "Amazang chackan saosaga"
+| 8 | accents | th/z ch/sh s/z ing/in' en,an/on | "Amazin' chickon sausage"
 
 #### Examples
-*1,4,5,7* - "Omozomj kokkom zozojo"
-*3,8* - "Anabaph djadlap tootoho"
+*1,3,4,6* - "Omozomj kokkom zozojo"
+
+*2,7* - "Anabaph djadlap tootoho"
 
 
 ## Nomenclature Examples
