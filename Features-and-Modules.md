@@ -17,6 +17,8 @@ This round implements the most basic functionality in real-life code, exposing l
 * Implement console commands
 * Reevaluate design for prejudice and attempt to reduce or generalize
 
+> Here on in, each round has three parts. The first is an artistic or ongoing design path, the second is based on interface and mainly client logic, while the third is based in back-end accommodations and large scale logics. They are aligned for reasons of comparative purposes, the workload in each round is not intended to be consistent or evenly shared.
+
 ## Round 3a - Let there be Art
 Development can split here, allowing for some initial art work and more informed concept art generation or commissioning.
 
@@ -36,9 +38,37 @@ Before including other characters (which balloons considerations for process, kn
 * Stub out modifiers for traits and skills based on held or worn items
 
 ## Round 4a - Model Art
+Begin designing simple concepts for characters.
+
+1. Propose concepts for character models
+* Mock up designs with various wearables, tools, weapons
+* Sketch related styles for some animals
+
 ## Round 4b - Combat Model
+Some sort of conflict resolution is needed for many areas of the game including
+hunting, defending against wildlife, and PvP actions like battles, murder, and mugging.
+
+4. Encode critical character and item traits for combat
+* Build shelter characteristics and stealth/detection methods
+* Set thresholds for aggro+detection to initiate and end combat series
+* Allow animals to fight over territory, even hunt each other
+* Locate character skills for initiating combat series
+
 ## Round 4c - Data Model
+If the world is persistent, the characters will need to have a persistent existence in the server that can be updated and synced with the client. A consistent data model will allow for simpler coordination.
+
+9. Categorize methods that can be left to clients, those that must be shared, and those that can only be trusted on the server
+* Document possible requests and updates
+* Determine minimum exchange required for emulation of multi-user worlds
+* Align back-end data with front-end models
+
 ## Round 5a - Entities Art
+Extend popular concepts to other entities - animals, plants
+
+1. Design evolvable models for various animals (grazing, large and small herbivores, omnivores, flying?)
+* Design evolvable models for plants (turf, grains, flowers, briars, berrys, nuts, fruits, lumber)
+* Consider possible interactions and visible cues for level of shelter, concealment, movement
+
 ## Round 5b - Structures, Outbuildings, and Workyards
 ## Round 5c - Multi-mode AI
 ## Round 6a - World Art
@@ -68,7 +98,18 @@ Before including other characters (which balloons considerations for process, kn
 ## Round 14a - Iconography for Composited Items
 ## Round 14b - Compositing and Upgrading Items
 ## Round 14c - Organically Generated Items
-## Round 15 - (civics)
+## Round 15a - Military Machines and Vehicles
+## Round 15b - Cooperative Military Actions
+## Round 15c - Group Automation and Campaigns
+## Round 16a - City Buildings
+## Round 16b - Advanced Offices and Demes
+## Round 16c - Mass AI and Decision-making
+## Round 17a - Currency and Scripts
+## Round 17b - Advanced Occupations
+## Round 17c - Balancing Exchange Rates
+## Round 18a - Stages of User Awareness
+## Round 18b - Points of Inflection for UI
+## Round 18c - Standardized Messages
 
 # <a name="DesignStage"></a>Design Stage
 * Characters
