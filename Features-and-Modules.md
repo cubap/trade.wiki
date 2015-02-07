@@ -65,7 +65,10 @@ Before including other characters (which balloons considerations for process, kn
 ## Round 13a - Language Development
 ## Round 13b - Naming Objects
 ## Round 13c - In-Game Communication
-## Round 14a - 
+## Round 14a - Iconography for Composited Items
+## Round 14b - Compositing and Upgrading Items
+## Round 14c - Organically Generated Items
+## Round 15 - (civics)
 
 # <a name="DesignStage"></a>Design Stage
 * Characters
