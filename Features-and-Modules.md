@@ -66,10 +66,18 @@ If the world is persistent, the characters will need to have a persistent existe
 Extend popular concepts to other entities - animals, plants
 
 1. Design evolvable models for various animals (grazing, large and small herbivores, omnivores, flying?)
-* Design evolvable models for plants (turf, grains, flowers, briars, berrys, nuts, fruits, lumber)
+* Design evolvable models for plants (turf, grains, flowers, briars, berries, nuts, fruits, lumber)
 * Consider possible interactions and visible cues for level of shelter, concealment, movement
 
 ## Round 5b - Structures, Outbuildings, and Workyards
+At this point the character will be able to move around in a world with several entities in it and
+craft simple tools. Building an external structure that imposes on the map is a new trick.
+
+4. Implement a simple tent that can be left in place but does not impact the tile otherwise.
+* Build simple huts (see [Shelters](Shelters)) that change the space they occupy
+* Plan building sessions for planned
+
+
 ## Round 5c - Multi-mode AI
 ## Round 6a - World Art
 ## Round 6b - Other People
