@@ -75,41 +75,174 @@ craft simple tools. Building an external structure that imposes on the map is a 
 
 4. Implement a simple tent that can be left in place but does not impact the tile otherwise.
 * Build simple huts (see [Shelters](Shelters)) that change the space they occupy
-* Plan building sessions for planned
-
+* Plan building sessions for planned structures to be built over time
+* Allow for contributions from multiple craftsmen in series and parallel
+* Encode different building types (enclosed, pavillion, fence/wall, path)
+* Consider freeform building for public art or decorative elements
 
 ## Round 5c - Multi-mode AI
+Characters and entities will always make their own decisions, but external factors may make some 
+characters drones to a specific purpose with high priority.
+
+10. Influence AI with shared goals such as parties for gathering, hunting, or herd animals
+11. Allow for leadership where one character's decisions cascade to organize the others, such 
+as military or tribal assignments
+12. Allow for civic or corporate laws that strongly influence decisions of group membership
+by sharing goals or enforcing leadership decisions
+
 ## Round 6a - World Art
+Place entities into landscapes and build the world of `Trade`.
+
+1. Actual graphics for base tiles and attachment for actual entities and structures
+* Concepts for environments with built out turf, terrain, topography, and features
+* Real examples of simply understood landscapes with low level discretion and a more knowledgeable gaze
+
 ## Round 6b - Other People
+Adding an additional characters that are making their own complex decisions is a challenging
+point of development for resource management, gameplay, and balance.
+
+4. Introduce multiple player characters with simple automation
+* Handle interruptive commands on one character and control the response
+* Test multiple user-coached characters at once, especially acting on the same resources
+
 ## Round 6c - Updating Clients
+Getting regular and accurate data out to clients minimizes unexpected behaviors. However,
+it may not be necessary that everyone actually experience an identical game at once if the
+experience is close enough not to notice.
+
+8. Evaluate the minimum data needed to calculate multiple users and many characters at once
+* Establish system for maintaining sync
+* Consider and catch failure paths when timers or data mismatch or updates fail
+
 ## Round 7a - Revised Concept Art
+This is the first strong commitment to a single style for the art and iconography in the game. 
+Actual models may require revision and new concepts are more tightly defined.
+
 ## Round 7b - Military Skills and Interactions
+A tribal path of development includes organic leadership emerging from simple chains of `obey` or `follow orders` commands based around resource collecting, protection, or targeting. At higher levels, these skills will cross-contaminate civic governments, corporate security or convoys, and educational reeducation effectiveness.
+
 ## Round 7c - Storing Reputation
+Each character holds an opinion of each other character she has encountered, based on observed actions and gossip.
+This might be murder to code, as it may be close to, but necessarily different from the personality a character
+radiates to someone whom she has never met.
+
 ## Round 8a - Icons Revisited
+Given a better understanding of the game systems and overall style of the `Trade` world, the existing
+icon set will likely be incomplete.
+
 ## Round 8b - Civic Skills and Interactions
+Civic development proliferates new offices (and perhaps structures) the way that military development proliferates
+new skills and group commands. Civics will need to handle group decision-making first and foremost, but also
+supports community services, identity, and infrastructure.
+
 ## Round 8c - Math for Groups
+New commands for groups will require a good definition of a group, which must be more than the opt-in
+"guild" or "clan" systems in other games. A leader may confer membership in some cases, but there is
+also the need for determining when a cluster of homes graduates to a group with new civic possibilities
+or when characters have either experienced each other enough to start working together or have formed
+a large enough squad that a leader may emerge and how these allegiances may be enforced during something
+like a large battle where two groups will share goals and proximity but be at cross-purposes.
+
 ## Round 9a - Marketing Boards
+Considering an immanent alpha release, we'll need something sexy to show off on forums and cocktail parties.
+
 ## Round 9b - Corporate and Educational Skills and Interactions
+The goods and services industries will be an area of the game where the non-adventurer types will want to
+thrive and it will need to offer interest and challenge. Apprenticeships and education must exist to accelerate
+development for characters who come into an already forming civilization. Corporate and educational interests
+also become the foundation on which increasingly advanced skills and knowledge will be built.
+
 ## Round 9c - Skill/Structure Interactions
+Logic must be built to accommodate the bidirectional relationship between structures and skills. A workyard
+may improve the speed or quality of crafting done within, but after sufficient experience chopping wood,
+preserving meats, or weaving fabrics (for example) a workyard may be specialized to an axeyard, smokehouse,
+or weavery (perhaps requiring new equipment), which will in turn improve the speed of skill development for
+those crafting within its purpose.
+
 ## Round 10a - Greenlight Prerelease
+Pick one or more outlets to publish intent and see what momentum can be gathered on Steam, Kickstarter,
+Indiegogo, Gambitious, etc.
+
 ## Round 10b - Turf and Surfaces
+With all the atop the ground stuff managed, the turf itself could use some attention. Turf entities (grasses, grains, flowers) are the basis of most farming. Surfaces and soil types will impact usage and collection of other resources.
+
 ## Round 10c - User Management
+There must be a way to log in and out of the game to control the right character. In addition to multiple characters, it may also be nice to at least stub out some control panel functions that may allow for making some decisions or receiving notifications on a mobile device, just observing a character without interaction or (most ambitiously) reconstructing a past event as a bit of a rendering from historical data.
+
 ## Round 11a - User Documentation and Trees
+Tree never look real and new users never know what to do to start a game. Fix that.
+
 ## Round 11b - Multiple Animal Classes
+Diversify animals into predators and prey. Large and small versions of grazers, foragers, and predators in rough equivalence to, say, bovines and lagomorphs, characters and rodents, volpine and lupine (or ursine?). Flying and swimming animals is out of scope for the first round unless something great happens, though an egg laying animal may be a worthwhile addition. This could be regionalized later to great effect.
+
 ## Round 11c - Planning AI
+Extend decision-making for automated activities to some prediction for evasion or seasonal changes to simulate instinct in animals. For characters, intention can be extended to planning for a building or skill goal as well.
+
 ## Round 12a - Character Customizations
+What is determined by a characters actions, fitness, and wearables and what may be left to personal choice?
+A user may determine that a stylish hat suits a character better and customize through crafting or purchase, so
+perhaps services such as barber or tattoo shops would be similarly useful.
+
 ## Round 12b - Multiple Plant Classes
+Diversify turf and imagine the distinction between types of grain or vegetables. Trees bearing fruit, nuts, or
+lumber may have overlapping contents, but be used for different qualities. Bushes with thorns may be great shelter
+for small foragers though they offer little food or construction material the way hedges or berries would. It is
+considerable that a skilled horticulturalist, later in the game, may even notice deeper traits in simple plants
+and create new species through breeding (see reach goal of domestication of animals here as well).
+
 ## Round 12c - Complex Pathfinding
+More entities on the board means more consideration for paths, movement, and obstacles. A good method will also
+allow for coordinated group movement, as appropriate.
+
 ## Round 13a - Language Development
+This is a reach and requires a creative eye to see if it can be fun as well, but consider the notes on [Language in Trade](Language in Trade).
+
 ## Round 13b - Naming Objects
+At some point, items become recognizably discrete from other items around them. It is then that `Trade` will ask the character to label this new thing. Most recognition is based on form and icons, so the label is a convenience, but not an insignificant one. Most users will want to name towns, money, shops, characters, and landmarks. With sign-making, perhaps everything can be accommodated except money (an enum of symbols?) and characters themselves.
+
 ## Round 13c - In-Game Communication
+Iconography covers a lot of interactions, but the design phase will dictate other, direct methods of communicating
+from character to character (chat, shouting, messages) keeping in mind that this may also need to accommodate
+user to automaton and inter-automaton conversations. As language agnostic as is reasonable, let's say.
+
+> This may be a good beta release milestone location.
+
 ## Round 14a - Iconography for Composited Items
+Consider the relationship between a stone scraper and a hand-axe. As tools become more complex, a system of combining several icons to represent the resulting item may be needed.
+
 ## Round 14b - Compositing and Upgrading Items
+Some tools and structures may be decomposable or upgradable to improve quality, repair condition, or refocus
+purpose.
+
 ## Round 14c - Organically Generated Items
-## Round 15a - Military Machines and Vehicles
+Might the model allow for a user to compose a previously non-existent item that has certain purposes for
+which the game allows by combination of parts instead of a previous recipe?
+
+## Round 15a - Machines and Vehicles
+Related to structures (as map impacting crafted entities) are machines. This may be military defense equipment or
+anvils, looms, and other crafting assistants. If these machines move around the map, they become vehicles.
+Important early vehicles include carts and wagons for transporting goods and characters, while later in the
+game artillery and siege equipment may magnify force.
+
 ## Round 15b - Cooperative Military Actions
+Group movement and simple commands should be covered by this point, but a shared goal is not as developed
+as tactics and it must be considered how far down the chain of command a final purpose must be known to
+effect real strategic movement. The communication to coordinate these actions must be equally advanced.
+
 ## Round 15c - Group Automation and Campaigns
+Civic, tribal, and corporate groups will all need to set some long-range goals. I'm not sure how to do this
+other than the group commands already covered, but if a new way reveals itself, it should be attacked here.
+Options include setting easily self-verifiable thresholds, like "Collect 4000 quarried stones" or "Build 6
+new homes in this area", or emulating more consistent communication by distributing some smaller goals and
+maintaining the "order" outside of any single character, or completely planning out a structure or infrastructure
+layout and letting participants select where they contribute, or by applying a single goal to a shared group
+goal such that the group moves to (x,y) while each member just knows they want to keep with the group.
+
 ## Round 16a - City Buildings
+This is important. Civic advances are necessary for most building abilities beyond dwellings. Even a military
+watchtower or corporate depot needs to be associated with a civic center. Services like fire protection,
+policing, or banks are enhanced with good structures in which to maintain employees, materials
+
 ## Round 16b - Advanced Offices and Demes
 ## Round 16c - Mass AI and Decision-making
 ## Round 17a - Currency and Scripts
@@ -137,6 +270,7 @@ craft simple tools. Building an external structure that imposes on the map is a 
  * Outline shared methods and behaviors
  * Generalize traits, levels, and skills
  * Define patterns of growth for each class
+ * Consider meaningful real-life examples of civilization development (like domestication of animals) and determine whether it can be made relevant inexpensively
  * Establish inventory and internal diversity
  * Consider iconography for sets and subsets
 * Items
