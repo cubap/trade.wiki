@@ -241,15 +241,51 @@ goal such that the group moves to (x,y) while each member just knows they want t
 ## Round 16a - City Buildings
 This is important. Civic advances are necessary for most building abilities beyond dwellings. Even a military
 watchtower or corporate depot needs to be associated with a civic center. Services like fire protection,
-policing, or banks are enhanced with good structures in which to maintain employees, materials
+policing, or banks are enhanced with good structures in which to maintain employees, resources, or machines.
+City buildings include infrastructure and defence as well - walls, gatehouses, and roads.
 
 ## Round 16b - Advanced Offices and Demes
+As leadership complicates in larger and larger groups within a city, it is not as simple to assign roles as 
+within the military path where goals are less diverse. The leader may need to defer decisions to others,
+even the members of the city (like democracy). Zoning, spending, taxes, exchange rates, curfews, subsidies, public
+schools, public housing - all these would be easily controllable, but challenging to define.
+
 ## Round 16c - Mass AI and Decision-making
+Group goal-attainment has hopefully been worked out already, but real decision-making has not been. If a civic group is following a democratic model and needs to decide what sort of things to do next, how is this done?
+Will a leader propose a few options between which characters (many who may be AI controlled) can select an option
+based on perceived support by close relations, most likely personal benefit, or an evaluation of community vs. personal good determined by individual personality profiles?
+
 ## Round 17a - Currency and Scripts
+It makes sense that an easily portable representation of real goods will be developed to simplify exchanges. In
+the military, a salary may include credits that can be spent in shops or towns where protection is given. Groups
+of merchants may agree on a unified script to simplify and encourage shopping within their ecosystem. Most likely,
+the most stable currencies will be backed by towns that exchange money for goods and services needed for 
+infrastructure and development.
+
 ## Round 17b - Advanced Occupations
+All occupations will be a function of having enough skill and experience to have specialized in something, but
+certain occupations will only be available once diverse conditions are met. A furniture maker may collaborate with
+a musician to create musical instruments of increasing quality and complexity. A farmer may build skills in
+mathematics to unlock deep scientific paths. A skilled crafter may require skills in art or poetry to become
+a designer or an inventor.
+
 ## Round 17c - Balancing Exchange Rates
+Test available resources and their availability via average harvesting rates as a basis for the most stable
+exchange rates. Run AI models to see if these stabilize, fluctuate regularly, or spin out of control.
+
 ## Round 18a - Stages of User Awareness
+Already alluded to, but likely unimplemented completely, is the idea that a character starting out will have a 
+view of the world that lacks diversity and discernment. All trees look the same, all turf is grass, all 
+sticks are the same. As experience, knowledge, and skills grow, she will notice that some sticks are light and
+flexible while others are rigid and dense, suited for different purposes. Not only will this be available
+in crafting, but the visual cues should also be available.
+
 ## Round 18b - Points of Inflection for UI
+Most certainly for crafting and trading, the UI will need to adjust as knowledge grows. Each piece of material
+will have a different quality of level of suitableness for construction or crafting. The ability to stack
+materials with like is limited to those of similar character, but the more known about `flower seeds` the more
+a farmer may want to eat sunflower seeds and sow marigold seeds for pest control.
+
 ## Round 18c - Standardized Messages
 
 # <a name="DesignStage"></a>Design Stage
